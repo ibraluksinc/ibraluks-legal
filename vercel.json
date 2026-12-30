@@ -1,1 +1,88 @@
-{"headers":[{"source":"/(.*)","headers":[{"key":"Strict-Transport-Security","value":"max-age=63072000; includeSubDomains; preload"}]}]}
+{
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000; includeSubDomains; preload"
+        }
+      ]
+    },
+    {
+      "source": "/terms/driver/2026-11-21",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
+      "source": "/terms/driver/2026-11-21/",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
+      "source": "/terms/driver/2026-11-21/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/terms/driver",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/terms/driver/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/terms/driver/privacy",
+      "destination": "/privacy/",
+      "permanent": false
+    },
+    {
+      "source": "/terms/driver/privacy/",
+      "destination": "/privacy/",
+      "permanent": false
+    },
+    {
+      "source": "/terms/driver/support",
+      "destination": "/support/",
+      "permanent": false
+    },
+    {
+      "source": "/terms/driver/support/",
+      "destination": "/support/",
+      "permanent": false
+    },
+    {
+      "source": "/terms/driver/terms",
+      "destination": "/terms/",
+      "permanent": false
+    },
+    {
+      "source": "/terms/driver/terms/",
+      "destination": "/terms/",
+      "permanent": false
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/terms/driver/logo.png",
+      "destination": "/logo.png"
+    }
+  ]
+}
